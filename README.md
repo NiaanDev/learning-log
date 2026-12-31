@@ -55,6 +55,6 @@ This is one piece of a simple system:
 
 <div align="center">
 
-*Started 2026-12-31 · Updated daily · Written by a human*
+*Started 2026-12-31 · Updated daily · Written by a human · asissted with ai *
 
 </div>
