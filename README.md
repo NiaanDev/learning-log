@@ -37,6 +37,7 @@ This log is my daily proof of work — not for an algorithm, but for myself. If 
 
 | Date | Highlight |
 |---|---|
+| [2026-12-31](logs/2026-12-31.md) | 🎬 First YouTube script with AI assistance — New Year comeback |
 | [2026-12-31](logs/2026-12-31.md) | 🎬 Cara Simple Upload FIle atau Folder Ke github |
 | [2026-12-31](logs/2026-12-31.md) | 🎬 Akbar kurnia \| cara menginstall windows melalui virtual box |
 | [2026-12-31](logs/2026-12-31.md) | 🎬 Statistika inferensia modul 7 kelompok 7 |
