@@ -7,8 +7,10 @@ def update_readme(date, title):
     row = f"| [{date}](logs/{date}.md) | 🎬 {title} |"
     if row in text: return
     marker = "|---|---|\n"
-    if marker in text:
-        head, tail = text.split(marker, 1)
+    entries_at = text.find("## Entries")
+    if entries_at >= 0 and marker in text[entries_at:]:
+        cut = text.index(marker, entries_at) + len(marker)
+        head, tail = text[:cut - len(marker)], text[cut:]
         # keep only the newest 14 rows
         rows = [l for l in tail.splitlines() if l.startswith("| [")]
         rest = "\n".join(l for l in tail.splitlines() if not l.startswith("| ["))
