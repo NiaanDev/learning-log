@@ -15,7 +15,12 @@ for v in reversed(new):
         subs=" ".join(dict.fromkeys(lines))[:12000]
         if subs: break
     if not subs:
-        print("no subtitles",vid); seen.add(vid); continue
+        date=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=7))).strftime("%Y-%m-%d")
+        path=pathlib.Path(f"logs/{date}.md"); path.parent.mkdir(exist_ok=True)
+        entry=f"\n## 🎬 {title}\n\n[Watch on YouTube](https://www.youtube.com/watch?v={vid})\n"
+        if path.exists(): path.write_text(path.read_text()+entry)
+        else: path.write_text(f"# {date}\n"+entry)
+        print("logged title only",vid); seen.add(vid); continue
     prompt=f"Ringkas video belajar ini jadi entri log belajar singkat dalam Bahasa Indonesia, sudut pandang orang pertama, maksimal 150 kata, jujur dan sederhana. Judul: {title}\n\nSubtitle:\n{subs}"
     body=json.dumps({"model":"qwen/qwen3.8-27b","messages":[{"role":"user","content":prompt}],"max_tokens":600}).encode()
     req=urllib.request.Request("https://api.groq.com/openai/v1/chat/completions",data=body,headers={"Authorization":f"Bearer {os.environ['GROQ_API_KEY']}","Content-Type":"application/json","User-Agent":"OpenAI/Python 1.0"})
