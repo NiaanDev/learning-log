@@ -28,6 +28,10 @@ This log is my daily proof of work — not for an algorithm, but for myself. If 
 
 | # | Rule |
 |---|---|
+| [2026-12-31](logs/2026-12-31.md) | 🎬 Cara Simple Upload FIle atau Folder Ke github |
+| [2026-12-31](logs/2026-12-31.md) | 🎬 Akbar kurnia \| cara menginstall windows melalui virtual box |
+| [2026-12-31](logs/2026-12-31.md) | 🎬 Statistika inferensia modul 7 kelompok 7 |
+| [2026-12-31](logs/2026-12-31.md) | 🎬 Tugas Matematika Diskrit Tentang penjelasan matrmatika diskrit dan fungsinya dalam kehidupan |
 | 1 | One entry a day, written by me, in my own words |
 | 2 | Short is fine. Honest is required |
 | 3 | Mistakes count double — they're the best entries |
