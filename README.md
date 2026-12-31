@@ -1,15 +1,55 @@
-# Learning Log
+<div align="center">
 
-One honest entry a day. What I learned, what I built, what I got wrong.
+# 📓 Learning Log
 
-No empty commits, no filler — if a day is green here, something real happened.
+### One honest entry a day.
 
-## How it works
+*What I learned · what I built · what I got wrong*
 
-- Every night, one short entry in `logs/YYYY-MM-DD.md`
-- Written by me, in my own words
-- Part of a simple idea: use AI as a tool, keep the human value
+![status](https://img.shields.io/badge/status-day_one-brightgreen)
+![rule](https://img.shields.io/badge/rule-no_empty_commits-blue)
+![fuel](https://img.shields.io/badge/fuel-curiosity-orange)
 
-## Latest
+</div>
 
-- [2026-12-31](logs/2026-12-31.md) — Day one
+---
+
+## Why this exists
+
+AI can write the code. AI can write the words. So what's left for the human?
+
+**Judgment. Taste. Responsibility. Understanding that actually sticks.**
+
+This log is my daily proof of work — not for an algorithm, but for myself. If a day is green on my contribution graph, something real happened that day. No filler, no fake streaks.
+
+> "try everything" — but write it down.
+
+## The rules
+
+| # | Rule |
+|---|---|
+| 1 | One entry a day, written by me, in my own words |
+| 2 | Short is fine. Honest is required |
+| 3 | Mistakes count double — they're the best entries |
+| 4 | AI helps with the commit, never with the thinking |
+
+## Entries
+
+| Date | Highlight |
+|---|---|
+| [2026-12-31](logs/2026-12-31.md) | Day one — portal profile, free AI APIs, and a decision about human value |
+
+## The bigger picture
+
+This is one piece of a simple system:
+
+- 🏃 **Body** — workout every morning
+- 🎓 **Mind** — thesis reading every night
+- 🛠️ **Craft** — build something real, a little at a time
+- 📓 **Proof** — this log, every day
+
+<div align="center">
+
+*Started 2026-12-31 · Updated daily · Written by a human*
+
+</div>
